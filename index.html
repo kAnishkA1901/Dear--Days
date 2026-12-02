@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dear Days — a little CSS-only digital scrapbook.">
+  <title>Dear Days | Digital Scrapbook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-icon">✦</span> dear days</a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#journal">My journal</a>
+      <a href="#about">About</a>
+    </nav>
+    <span class="status"><i></i> your little space</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A DIGITAL MEMORY BOOK</p>
+        <h1>Keep the little<br><em>things.</em></h1>
+        <p class="intro">A quiet corner for photographs, tiny notes, favourite words and the moments you don't want to forget.</p>
+        <a class="button button-primary" href="#journal">Open your journal <span>↗</span></a>
+        <p class="micro-copy">MADE OF MEMORIES & A LITTLE BIT OF MAGIC</p>
+      </div>
+      <a class="hero-book" href="#journal" aria-label="Open Dear Days journal">
+        <span class="hero-spark spark-one">✧</span>
+        <span class="hero-spark spark-two">✦</span>
+        <span class="cover-stamp">VOL. 01<br>EST. 2026</span>
+        <span class="cover-flower">✿</span>
+        <span class="cover-title">Dear<br>Days</span>
+        <span class="cover-subtitle">little moments, kept forever</span>
+        <span class="cover-rule"></span>
+        <span class="cover-bottom">OPEN ME</span>
+      </a>
+    </section>
+
+    <section class="journal-section" id="journal">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR PERSONAL SCRAPBOOK</p>
+          <h2>A page for everything.</h2>
+        </div>
+        <p class="section-note">Choose a spread below and make it yours.</p>
+      </div>
+
+      <div class="journal-shell">
+        <input class="spread-toggle" type="radio" name="spread" id="spread-one" checked>
+        <input class="spread-toggle" type="radio" name="spread" id="spread-two">
+        <input class="spread-toggle" type="radio" name="spread" id="spread-three">
+
+        <div class="book">
+          <article class="page left-page">
+            <div class="page-head"><span>DEAR DAYS / NOTES</span><span>01</span></div>
+            <div class="page-body">
+              <p class="date-label">A LITTLE INTRODUCTION</p>
+              <h3>Dear diary,</h3>
+              <p contenteditable="true" spellcheck="true" class="editable">This is a place for all the little things I want to remember. The ordinary days, the unexpected adventures, the people who make me smile.</p>
+              <p contenteditable="true" spellcheck="true" class="editable">Start typing here and make this page your own...</p>
+              <span class="deco-sticker sticker-heart">♡</span>
+              <span class="deco-sticker sticker-star">✦</span>
+            </div>
+            <div class="page-foot"><span>KEEP THIS MOMENT</span><span>01</span></div>
+          </article>
+          <article class="page right-page">
+            <div class="page-head"><span>THE BEGINNING</span><span>02</span></div>
+            <div class="page-body">
+              <div class="tape"></div>
+              <div class="photo-placeholder">
+                <span class="photo-icon">▧</span>
+                <strong>YOUR PHOTO HERE</strong>
+                <small>Replace this box with an image in the HTML</small>
+              </div>
+              <p contenteditable="true" spellcheck="true" class="editable caption-edit">A little snapshot of a day worth keeping.</p>
+              <div class="sticky-note" contenteditable="true" spellcheck="true">remember this:<br>the little things<br>are the big things ♡</div>
+              <span class="deco-sticker sticker-flower">✿</span>
+            </div>
+            <div class="page-foot"><span>COLLECT MOMENTS</span><span>02</span></div>
+          </article>
+
+          <article class="page left-page spread-two-left">
+            <div class="page-head"><span>PLACES & PEOPLE</span><span>03</span></div>
+            <div class="page-body">
+              <p class="date-label">A DAY OUT</p>
+              <h3>Somewhere lovely</h3>
+              <p contenteditable="true" spellcheck="true" class="editable">Write about a place you visited, a small adventure, or a day that felt a little different from the rest.</p>
+              <div class="ticket">ADMIT ONE <b>✦</b><small>GOOD TIMES ONLY</small></div>
+              <span class="deco-sticker sticker-moon">☾</span>
+            </div>
+            <div class="page-foot"><span>OUT & ABOUT</span><span>03</span></div>
+          </article>
+          <article class="page right-page spread-two-right">
+            <div class="page-head"><span>PHOTO MEMORIES</span><span>04</span></div>
+            <div class="page-body">
+              <div class="photo-placeholder photo-blue"><span class="photo-icon">✧</span><strong>ADD A MEMORY</strong><small>Use your own image in the HTML</small></div>
+              <p contenteditable="true" spellcheck="true" class="editable caption-edit">The kind of day you wish you could replay.</p>
+              <span class="deco-sticker sticker-butterfly">୨୧</span>
+            </div>
+            <div class="page-foot"><span>WISH YOU WERE HERE</span><span>04</span></div>
+          </article>
+
+          <article class="page left-page spread-three-left">
+            <div class="page-head"><span>THOUGHTS & THINGS</span><span>05</span></div>
+            <div class="page-body">
+              <p class="date-label">LITTLE REMINDERS</p>
+              <h3>Notes to self</h3>
+              <ul class="memory-list">
+                <li contenteditable="true">Take more pictures.</li>
+                <li contenteditable="true">Call someone you miss.</li>
+                <li contenteditable="true">Notice the good things.</li>
+              </ul>
+              <div class="mini-note" contenteditable="true">you are doing just fine ♡</div>
+            </div>
+            <div class="page-foot"><span>GENTLE REMINDERS</span><span>05</span></div>
+          </article>
+          <article class="page right-page spread-three-right">
+            <div class="page-head"><span>SOUNDTRACK</span><span>06</span></div>
+            <div class="page-body">
+              <p class="date-label">A SONG FOR THIS MEMORY</p>
+              <h3>Press play someday</h3>
+              <p contenteditable="true" class="editable">Write down a song title, a voice note idea, or the sound you want to remember.</p>
+              <div class="cassette">
+                <span class="cassette-label">SIDE A · DEAR DAYS</span>
+                <div class="cassette-reels"><i></i><i></i></div>
+                <span class="cassette-line"></span>
+              </div>
+              <span class="deco-sticker sticker-music">♫</span>
+            </div>
+            <div class="page-foot"><span>PLAY IT BACK</span><span>06</span></div>
+          </article>
+        </div>
+
+        <div class="page-navigation" aria-label="Choose journal spread">
+          <label class="nav-label nav-one" for="spread-one">01 — Welcome</label>
+          <label class="nav-label nav-two" for="spread-two">02 — Adventures</label>
+          <label class="nav-label nav-three" for="spread-three">03 — Little things</label>
+        </div>
+      </div>
+      <p class="editor-tip">TIP: Click on the writing to edit it. Changes are temporary and will reset when the page reloads.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-card">
+        <span class="about-symbol">✧</span>
+        <div>
+          <p class="eyebrow">A NOTE TO REMEMBER</p>
+          <h2>Not every memory needs a reason.</h2>
+          <p>Dear Days is a simple digital scrapbook concept made for collecting thoughts, little stories and favourite moments. Make the pages your own.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>dear days</span><span>made with care & a little nostalgia ♡</span><span>2026</span>
+  </footer>
+</body>
+</html>
