@@ -1,8 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  /* =========================
-     SAVE EDITABLE TEXT
-  ========================= */
-
   const editableElements = document.querySelectorAll("[data-save]");
 
   editableElements.forEach((element) => {
@@ -19,10 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* =========================
-     UPLOAD AND SAVE PHOTOS
-  ========================= */
-
   const photoBoxes = document.querySelectorAll(".photo-upload");
 
   photoBoxes.forEach((box) => {
@@ -30,21 +22,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const image = box.querySelector(".memory-image");
 
     const photoKey = `deardays-photo-${box.dataset.photo}`;
-
-    // Restore the photo when the page loads
     const savedPhoto = localStorage.getItem(photoKey);
 
     if (savedPhoto) {
       image.src = savedPhoto;
       box.classList.add("has-photo");
     }
-
-    // Open the file picker
+    
     box.addEventListener("click", () => {
       input.click();
     });
 
-    // Handle selected image
     input.addEventListener("change", () => {
       const file = input.files[0];
 
@@ -103,10 +91,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* =========================
-     JOURNAL NAVIGATION
-  ========================= */
-
   const spreadInputs = document.querySelectorAll('input[name="spread"]');
 
   const spreadLabels = document.querySelectorAll(".nav-label");
@@ -137,10 +121,6 @@ document.addEventListener("DOMContentLoaded", () => {
     firstLabel.classList.add("active");
   }
 
-  /* =========================
-     CLEAR SAVED MEMORIES
-  ========================= */
-
   const clearButton = document.querySelector("#clear-memories");
 
   if (clearButton) {
@@ -161,10 +141,6 @@ document.addEventListener("DOMContentLoaded", () => {
       location.reload();
     });
   }
-
-  /* =========================
-     CURRENT YEAR
-  ========================= */
 
   const year = document.querySelector("#footer-year");
 
